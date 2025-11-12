@@ -1,0 +1,22 @@
+h1 {
+  color: gray;
+  font-size: 50px;
+  margin: 0;
+}
+
+body {
+  height: 100vh;
+  display: block;
+  background: white;
+}
+
+/* START BELOW THIS LINE */
+@media (min-width: 1000px) { body {background: teal;}}
+@media (min-width: 700px) and (max-width: 999px) { body {background: plum;}}
+@media (max-width: 699px) { body { background: lightgray;}}
+@media (min-width: 900px) and (max-height: 500px) {h1 { font-size: 36px; letter-spacing: 4px;}}
+@media (min-height: 700px), (max-width: 500px) { #one {text-decoration: underline;} #three {text-transform: uppercase;}}
+@media (orientation: landscape) { body { display: flex; justify-content: space-around; align-items: center; flex-direction: row;}}
+@media (orientation: portrait) { body { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 10px;}}
+@media (orientation: portrait) and (max-width: 400px) {h1 {font-size: 32px; line-height: 1.2;}}
+@media (min-aspect-ratio: 16/9) {#two {border-bottom: 6px solid gray;}}
